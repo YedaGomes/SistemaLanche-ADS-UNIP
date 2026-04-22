@@ -1,0 +1,8 @@
+SELECT TOP (1000) [Id]
+      ,[NomeProduto]
+      ,[Temperatura]
+      ,[DataValidade]
+      ,[Quantidade]
+      ,[EstoqueMinimo]
+      ,[DataRegistro]
+  FROM [LancheDB].[dbo].[Estoque]
